@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="logo" aria-label="Website logo">
+      <span class="logo-mark" aria-hidden="true">◉</span>
+      <h1 class="logo-text">AgeCalc</h1>
+    </header>
+
+    <section class="card" aria-labelledby="app-title">
+      <h2 id="app-title">Age Calculator</h2>
+      <p class="subtitle">Enter your date of birth to get your exact age.</p>
+
+      <form id="age-form" novalidate>
+        <div class="inputs">
+          <label>
+            Day
+            <input id="day" type="number" min="1" max="31" placeholder="DD" required />
+          </label>
+          <label>
+            Month
+            <input id="month" type="number" min="1" max="12" placeholder="MM" required />
+          </label>
+          <label>
+            Year
+            <input id="year" type="number" min="1900" max="2100" placeholder="YYYY" required />
+          </label>
+        </div>
+
+        <button type="submit">Calculate Age</button>
+      </form>
+
+      <p id="message" class="message" role="alert" aria-live="polite"></p>
+
+      <div id="result" class="result" aria-live="polite">
+        <p><strong id="years">0</strong> Years</p>
+        <p><strong id="months">0</strong> Months</p>
+        <p><strong id="days">0</strong> Days</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
